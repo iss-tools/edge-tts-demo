@@ -1,5 +1,8 @@
 export default defineNuxtConfig({
-  modules: ['@nuxtjs/i18n', '@nuxt/eslint'],
+  modules: ['@nuxtjs/i18n', '@nuxt/eslint', '@nuxtjs/sitemap'],
+  site: {
+    url: 'https://tts.pptboard.com'
+  },
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
   compatibilityDate: '2024-04-03',

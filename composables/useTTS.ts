@@ -24,8 +24,8 @@ export function useTTS() {
   const generateAudio = async (request: TTSRequest): Promise<Blob> => {
     // The backend endpoint is at /v1/audio/speech
     // We assume backend runs on localhost:3000 by default (as per Express server)
-    // In production this might need an env var.
-    const baseUrl = 'http://localhost:3000';
+    // Use relative path so it works in production and dynamically resolves to the correct host/port
+    const baseUrl = '';
     
     const response = await fetch(`${baseUrl}/v1/audio/speech`, {
       method: 'POST',
