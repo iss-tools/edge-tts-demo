@@ -38,7 +38,8 @@ The repository includes a `wrangler.toml` configuration file. Click the Cloudfla
 - Node.js (v18+)
 - pnpm (v8+)
 
-### Installation & Run
+### 🚀 Installation & Run
+
 ```bash
 # Clone the repository
 git clone https://github.com/iss-tools/edge-tts-demo.git
@@ -47,15 +48,14 @@ cd edge-tts-demo
 # Install dependencies
 pnpm install
 
-# Start the development server (runs both Nuxt frontend and Express backend)
+# Start the development server (Nuxt 3 Full-stack)
 pnpm dev
 ```
-- Frontend UI: `http://localhost:3001`
-- Backend API: `http://localhost:3000`
+- Web UI & API: `http://localhost:3000`
 
 ## 🔌 API Usage
 
-The backend provides a fully OpenAI-compatible Text-to-Speech endpoint at `/v1/audio/speech`.
+The built-in Nitro server provides a fully OpenAI-compatible Text-to-Speech endpoint at `/v1/audio/speech`.
 
 ```bash
 # cURL Example

@@ -38,7 +38,8 @@
 - Node.js (v18+)
 - pnpm (v8+)
 
-### 安装与运行
+### 🚀 安装与运行
+
 ```bash
 # 克隆仓库
 git clone https://github.com/iss-tools/edge-tts-demo.git
@@ -47,15 +48,14 @@ cd edge-tts-demo
 # 安装依赖
 pnpm install
 
-# 启动开发服务器 (同时启动 Nuxt 和 Express 后端)
+# 启动开发服务器 (Nuxt 3 全栈模式)
 pnpm dev
 ```
-- 前端页面: `http://localhost:3001`
-- 后端 API: `http://localhost:3000`
+- Web 界面与 API: `http://localhost:3000`
 
 ## 🔌 API 调用
 
-项目后端提供了一个完全兼容 OpenAI 格式的文字转语音接口 `/v1/audio/speech`。
+内置的 Nitro 服务器在 `/v1/audio/speech` 提供了完全兼容 OpenAI 格式的文本转语音接口。
 
 ```bash
 # cURL 调用示例

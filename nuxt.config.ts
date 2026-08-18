@@ -10,9 +10,7 @@ export default defineNuxtConfig({
       ]
     }
   },
-  devServer: {
-    port: 3001
-  },
+
   i18n: {
     locales: [
       { code: 'zh-CN', file: 'zh-CN.json' },
