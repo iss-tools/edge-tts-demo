@@ -25,7 +25,7 @@
 你可以通过以下按钮一键部署该项目的**前端 UI**：
 
 ### 部署到 Vercel
-项目根目录已经包含了 `vercel.json` 配置。点击上方 Vercel 按钮即可一键部署，Vercel 会自动识别并构建 Nuxt 项目，以及 Serverless API（如果可用）。
+得益于 Nuxt 3 的零配置特性，点击上方 Vercel 按钮即可一键部署。Vercel 会自动识别并构建 Nuxt 前端界面以及后端的 Serverless API。
 
 ### 部署到 Cloudflare Pages
 项目根目录已经包含了 `wrangler.toml` 配置。点击上方 Cloudflare 按钮即可将前端通过 Cloudflare Pages 进行全球边缘部署。

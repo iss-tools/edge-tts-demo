@@ -25,7 +25,7 @@ A powerful AI voice processing platform that integrates Text-to-Speech (TTS) fun
 You can quickly deploy the **frontend UI** of this project using the buttons below:
 
 ### Deploy to Vercel
-The repository includes a `vercel.json` configuration file. Simply click the Vercel button above to deploy. Vercel will automatically detect and build the Nuxt project, as well as the Serverless API (if available).
+Thanks to Nuxt 3's zero-config capabilities, you can simply click the Vercel button above to deploy. Vercel will automatically detect and build the Nuxt frontend as well as the Serverless API.
 
 ### Deploy to Cloudflare Pages
 The repository includes a `wrangler.toml` configuration file. Click the Cloudflare button above to deploy the frontend globally via Cloudflare Pages.
