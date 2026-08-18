@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Темный/Светлый режим"
+  },
+  "tts": {
+    "panelTitle": "Панель генерации голоса",
+    "inputLabel": "Текст",
+    "inputPlaceholder": "Введите текст...",
+    "defaultText": "Привет, добро пожаловать в Edge-TTS!",
+    "generateBtn": "Сгенерировать",
+    "generatingBtn": "Генерация...",
+    "translate": {
+      "panelTitle": "Перевод",
+      "original": "Оригинал",
+      "originalPlaceholder": "Введите текст...",
+      "label": "Перевод",
+      "placeholder": "Перевод...",
+      "copy": "Копировать",
+      "set": "Применить",
+      "selectLang": "Выбрать язык..."
+    },
+    "tasks": {
+      "title": "Список голосов",
+      "empty": "Добавьте голоса справа",
+      "status": {
+        "pending": "Ожидание",
+        "generating": "Генерация...",
+        "success": "Успех",
+        "error": "Ошибка"
+      },
+      "settings": {
+        "styleLabel": "Стиль",
+        "stylePlaceholder": "Выбрать",
+        "styleInherit": "(Наследовать)",
+        "speedLabel": "Скорость",
+        "pitchLabel": "Тон",
+        "download": "Скачать"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Голоса",
+    "filterLangPlaceholder": "Поиск языка...",
+    "allLangs": "Все",
+    "genderAll": "Все",
+    "genderMale": "М",
+    "genderFemale": "Ж",
+    "empty": "Нет результатов..."
+  },
+  "seo": {
+    "title": "Бесплатный TTS",
+    "desc1": "Добро пожаловать в Edge TTS.",
+    "featuresTitle": "Функции:",
+    "feature1": "74 языка",
+    "feature2": "Субтитры",
+    "feature3": "Настройки",
+    "feature4": "Без регистрации",
+    "feature5": "Бесплатно",
+    "feature6": "MP3",
+    "feature7": "Просто",
+    "howToTitle": "Как:",
+    "howTo1": "Язык:",
+    "howTo1Desc": "Выбор",
+    "howTo2": "Текст:",
+    "howTo2Desc": "Ввод",
+    "howTo3": "Настройки:",
+    "howTo3Desc": "Тон",
+    "howTo4": "Генерация:",
+    "howTo4Desc": "Клик",
+    "howTo5": "Скачать:",
+    "howTo5Desc": "MP3",
+    "desc2": "Для видео.",
+    "faqTitle": "FAQ",
+    "faq1Q": "Устройства?",
+    "faq1A": "Все",
+    "faq2Q": "Субтитры?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Настройки?",
+    "faq3A": "Да",
+    "faq4Q": "Цели?",
+    "faq4A": "Видео",
+    "faq5Q": "Естественность?",
+    "faq5A": "Знаки препинания",
+    "faq6Q": "Лимиты?",
+    "faq6A": "Нет",
+    "faq7Q": "Коммерция?",
+    "faq7A": "Да",
+    "faq8Q": "Приватность?",
+    "faq8A": "Безопасно",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Dunkel-/Hellmodus"
+  },
+  "tts": {
+    "panelTitle": "Sprachgenerierungs-Panel",
+    "inputLabel": "Text zur Spracherzeugung",
+    "inputPlaceholder": "Text eingeben...",
+    "defaultText": "Hallo, willkommen beim Edge-TTS!",
+    "generateBtn": "Audio generieren",
+    "generatingBtn": "Generiere...",
+    "translate": {
+      "panelTitle": "Übersetzungs-Panel",
+      "original": "Originaltext",
+      "originalPlaceholder": "Text eingeben...",
+      "label": "Übersetzter Text",
+      "placeholder": "Übersetzung...",
+      "copy": "Kopieren",
+      "set": "Übernehmen",
+      "selectLang": "Sprache wählen..."
+    },
+    "tasks": {
+      "title": "Stimmenliste",
+      "empty": "Bitte Stimmen hinzufügen",
+      "status": {
+        "pending": "Ausstehend",
+        "generating": "Generiere...",
+        "success": "Erfolg",
+        "error": "Fehler"
+      },
+      "settings": {
+        "styleLabel": "Stil",
+        "stylePlaceholder": "Stil wählen",
+        "styleInherit": "(Erben)",
+        "speedLabel": "Geschwindigkeit",
+        "pitchLabel": "Tonhöhe",
+        "download": "Herunterladen"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Stimmen-Panel",
+    "filterLangPlaceholder": "Sprache filtern...",
+    "allLangs": "Alle Sprachen",
+    "genderAll": "Alle",
+    "genderMale": "Männlich",
+    "genderFemale": "Weiblich",
+    "empty": "Keine Ergebnisse..."
+  },
+  "seo": {
+    "title": "Kostenloses Text-to-Speech",
+    "desc1": "Willkommen bei Edge TTS.",
+    "featuresTitle": "Funktionen:",
+    "feature1": "74 Sprachen",
+    "feature2": "Untertitel",
+    "feature3": "Einstellbar",
+    "feature4": "Keine Registrierung",
+    "feature5": "Kostenlos",
+    "feature6": "MP3",
+    "feature7": "Einfach",
+    "howToTitle": "Wie man:",
+    "howTo1": "Sprache:",
+    "howTo1Desc": "Wählen",
+    "howTo2": "Text:",
+    "howTo2Desc": "Eingeben",
+    "howTo3": "Einstellen:",
+    "howTo3Desc": "Anpassen",
+    "howTo4": "Generieren:",
+    "howTo4Desc": "Klicken",
+    "howTo5": "Download:",
+    "howTo5Desc": "Speichern",
+    "desc2": "Perfekt für Videos.",
+    "faqTitle": "FAQ",
+    "faq1Q": "Geräte?",
+    "faq1A": "Alle",
+    "faq2Q": "Untertitel?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Anpassung?",
+    "faq3A": "Ja",
+    "faq4Q": "Nutzung?",
+    "faq4A": "Videos",
+    "faq5Q": "Natürlich?",
+    "faq5A": "Satzzeichen",
+    "faq6Q": "Limits?",
+    "faq6A": "Keine",
+    "faq7Q": "Kommerziell?",
+    "faq7A": "Ja",
+    "faq8Q": "Datenschutz?",
+    "faq8A": "Sicher",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

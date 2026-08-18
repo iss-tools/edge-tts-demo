@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Przełącz Tryb Ciemny/Jasny"
+  },
+  "tts": {
+    "panelTitle": "Generator Głosu",
+    "inputLabel": "Tekst",
+    "inputPlaceholder": "Wpisz tekst...",
+    "defaultText": "Cześć, witaj w Edge-TTS!",
+    "generateBtn": "Generuj",
+    "generatingBtn": "Generowanie...",
+    "translate": {
+      "panelTitle": "Tłumaczenie",
+      "original": "Oryginał",
+      "originalPlaceholder": "Wpisz tekst...",
+      "label": "Przetłumaczony",
+      "placeholder": "Tłumaczenie...",
+      "copy": "Kopiuj",
+      "set": "Ustaw",
+      "selectLang": "Wybierz język..."
+    },
+    "tasks": {
+      "title": "Głosy",
+      "empty": "Dodaj głosy",
+      "status": {
+        "pending": "Oczekujące",
+        "generating": "Generowanie...",
+        "success": "Sukces",
+        "error": "Błąd"
+      },
+      "settings": {
+        "styleLabel": "Styl",
+        "stylePlaceholder": "Wybierz",
+        "styleInherit": "(Dziedzicz)",
+        "speedLabel": "Szybkość",
+        "pitchLabel": "Wysokość",
+        "download": "Pobierz"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Głosy",
+    "filterLangPlaceholder": "Filtruj...",
+    "allLangs": "Wszystkie",
+    "genderAll": "Wszystkie",
+    "genderMale": "Mężczyzna",
+    "genderFemale": "Kobieta",
+    "empty": "Brak wyników..."
+  },
+  "seo": {
+    "title": "Darmowy TTS",
+    "desc1": "Witaj w Edge TTS.",
+    "featuresTitle": "Funkcje:",
+    "feature1": "74 języki",
+    "feature2": "Napisy",
+    "feature3": "Regulacja",
+    "feature4": "Bez rejestracji",
+    "feature5": "Darmowe",
+    "feature6": "MP3",
+    "feature7": "Łatwe",
+    "howToTitle": "Jak używać:",
+    "howTo1": "Język:",
+    "howTo1Desc": "Wybierz",
+    "howTo2": "Tekst:",
+    "howTo2Desc": "Wpisz",
+    "howTo3": "Ustawienia:",
+    "howTo3Desc": "Dostosuj",
+    "howTo4": "Generuj:",
+    "howTo4Desc": "Kliknij",
+    "howTo5": "Pobierz:",
+    "howTo5Desc": "Zapisz",
+    "desc2": "Idealne do filmów.",
+    "faqTitle": "FAQ",
+    "faq1Q": "Urządzenia?",
+    "faq1A": "Wszystkie",
+    "faq2Q": "Napisy?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Dostosowanie?",
+    "faq3A": "Tak",
+    "faq4Q": "Użycie?",
+    "faq4A": "Filmy",
+    "faq5Q": "Naturalność?",
+    "faq5A": "Interpunkcja",
+    "faq6Q": "Limity?",
+    "faq6A": "Brak",
+    "faq7Q": "Komercyjne?",
+    "faq7A": "Tak",
+    "faq8Q": "Prywatność?",
+    "faq8A": "Bezpieczne",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

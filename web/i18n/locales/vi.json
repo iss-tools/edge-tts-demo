@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Chuyển đổi Sáng/Tối"
+  },
+  "tts": {
+    "panelTitle": "Tạo Giọng Nói",
+    "inputLabel": "Văn bản",
+    "inputPlaceholder": "Nhập văn bản...",
+    "defaultText": "Xin chào, chào mừng đến với Edge-TTS!",
+    "generateBtn": "Tạo Âm Thanh",
+    "generatingBtn": "Đang tạo...",
+    "translate": {
+      "panelTitle": "Dịch Thuật",
+      "original": "Văn bản gốc",
+      "originalPlaceholder": "Nhập văn bản...",
+      "label": "Văn bản đã dịch",
+      "placeholder": "Bản dịch...",
+      "copy": "Sao chép",
+      "set": "Thiết lập",
+      "selectLang": "Chọn ngôn ngữ..."
+    },
+    "tasks": {
+      "title": "Danh sách Giọng Nói",
+      "empty": "Thêm giọng nói",
+      "status": {
+        "pending": "Đang chờ",
+        "generating": "Đang tạo...",
+        "success": "Thành công",
+        "error": "Lỗi"
+      },
+      "settings": {
+        "styleLabel": "Phong cách",
+        "stylePlaceholder": "Chọn",
+        "styleInherit": "(Kế thừa)",
+        "speedLabel": "Tốc độ",
+        "pitchLabel": "Cao độ",
+        "download": "Tải xuống"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Giọng Nói",
+    "filterLangPlaceholder": "Lọc ngôn ngữ...",
+    "allLangs": "Tất cả",
+    "genderAll": "Tất cả",
+    "genderMale": "Nam",
+    "genderFemale": "Nữ",
+    "empty": "Không có kết quả..."
+  },
+  "seo": {
+    "title": "Chuyển Văn Bản Thành Giọng Nói",
+    "desc1": "Chào mừng đến với Edge TTS.",
+    "featuresTitle": "Tính năng:",
+    "feature1": "74 ngôn ngữ",
+    "feature2": "Phụ đề",
+    "feature3": "Có thể điều chỉnh",
+    "feature4": "Không cần đăng ký",
+    "feature5": "Miễn phí",
+    "feature6": "MP3",
+    "feature7": "Dễ dàng",
+    "howToTitle": "Cách sử dụng:",
+    "howTo1": "Ngôn ngữ:",
+    "howTo1Desc": "Chọn",
+    "howTo2": "Văn bản:",
+    "howTo2Desc": "Nhập",
+    "howTo3": "Cài đặt:",
+    "howTo3Desc": "Điều chỉnh",
+    "howTo4": "Tạo:",
+    "howTo4Desc": "Nhấp",
+    "howTo5": "Tải xuống:",
+    "howTo5Desc": "Lưu",
+    "desc2": "Hoàn hảo cho video.",
+    "faqTitle": "Câu hỏi thường gặp",
+    "faq1Q": "Thiết bị?",
+    "faq1A": "Tất cả",
+    "faq2Q": "Phụ đề?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Tùy chỉnh?",
+    "faq3A": "Có",
+    "faq4Q": "Sử dụng?",
+    "faq4A": "Video",
+    "faq5Q": "Tự nhiên?",
+    "faq5A": "Dấu câu",
+    "faq6Q": "Giới hạn?",
+    "faq6A": "Không",
+    "faq7Q": "Thương mại?",
+    "faq7A": "Có",
+    "faq8Q": "Bảo mật?",
+    "faq8A": "An toàn",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

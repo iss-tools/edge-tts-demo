@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Basculer le mode Sombre/Clair"
+  },
+  "tts": {
+    "panelTitle": "Panneau de génération de voix",
+    "inputLabel": "Texte à générer",
+    "inputPlaceholder": "Entrez le texte...",
+    "defaultText": "Bonjour, bienvenue sur le système Edge-TTS!",
+    "generateBtn": "Générer",
+    "generatingBtn": "Génération en cours...",
+    "translate": {
+      "panelTitle": "Panneau de traduction",
+      "original": "Texte original",
+      "originalPlaceholder": "Entrez le texte à traduire...",
+      "label": "Texte traduit",
+      "placeholder": "La traduction apparaîtra ici...",
+      "copy": "Copier",
+      "set": "Définir",
+      "selectLang": "Sélectionner la langue..."
+    },
+    "tasks": {
+      "title": "Liste des voix",
+      "empty": "Veuillez ajouter des voix depuis le panneau de droite",
+      "status": {
+        "pending": "En attente",
+        "generating": "Génération...",
+        "success": "Succès",
+        "error": "Échec"
+      },
+      "settings": {
+        "styleLabel": "Style",
+        "stylePlaceholder": "Sélectionner le style",
+        "styleInherit": "(Hériter)",
+        "speedLabel": "Vitesse",
+        "pitchLabel": "Hauteur",
+        "download": "Télécharger"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Panneau des voix",
+    "filterLangPlaceholder": "Filtrer la langue...",
+    "allLangs": "Toutes les langues",
+    "genderAll": "Tous",
+    "genderMale": "Homme",
+    "genderFemale": "Femme",
+    "empty": "Aucun résultat..."
+  },
+  "seo": {
+    "title": "Synthèse vocale en ligne gratuite",
+    "desc1": "Bienvenue sur Edge TTS. Aucune inscription requise.",
+    "featuresTitle": "Caractéristiques principales :",
+    "feature1": "Prend en charge 74 langues",
+    "feature2": "Génère des sous-titres",
+    "feature3": "Vitesse et hauteur réglables",
+    "feature4": "Aucune inscription nécessaire",
+    "feature5": "Totalement gratuit",
+    "feature6": "Téléchargement MP3",
+    "feature7": "Interface facile à utiliser",
+    "howToTitle": "Comment utiliser :",
+    "howTo1": "Choisissez la langue :",
+    "howTo1Desc": "Choisissez la langue",
+    "howTo2": "Entrez le texte :",
+    "howTo2Desc": "Entrez le texte",
+    "howTo3": "Ajustez les paramètres :",
+    "howTo3Desc": "Ajustez les paramètres",
+    "howTo4": "Générer :",
+    "howTo4Desc": "Cliquez sur Générer",
+    "howTo5": "Télécharger :",
+    "howTo5Desc": "Télécharger",
+    "desc2": "Parfait pour les vidéos, les livres audio, etc.",
+    "faqTitle": "Questions fréquemment posées",
+    "faq1Q": "Appareils pris en charge ?",
+    "faq1A": "Tous les appareils",
+    "faq2Q": "Formats de sous-titres ?",
+    "faq2A": "VTT et SRT",
+    "faq3Q": "Personnalisation ?",
+    "faq3A": "Vitesse et hauteur",
+    "faq4Q": "Cas d'utilisation ?",
+    "faq4A": "Vidéos, livres audio",
+    "faq5Q": "Résultats naturels ?",
+    "faq5A": "Utilisez la ponctuation",
+    "faq6Q": "Limites ?",
+    "faq6A": "Aucune limite",
+    "faq7Q": "Usage commercial ?",
+    "faq7A": "Oui, gratuit",
+    "faq8Q": "Confidentialité ?",
+    "faq8A": "Aucun texte stocké",
+    "apiTitle": "Documentation de l'API",
+    "apiDesc": "Format API OpenAI."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "สลับโหมดมืด/สว่าง"
+  },
+  "tts": {
+    "panelTitle": "แผงการสร้างเสียง",
+    "inputLabel": "ข้อความ",
+    "inputPlaceholder": "ป้อนข้อความ...",
+    "defaultText": "สวัสดี ยินดีต้อนรับสู่ Edge-TTS!",
+    "generateBtn": "สร้างเสียง",
+    "generatingBtn": "กำลังสร้าง...",
+    "translate": {
+      "panelTitle": "แปลภาษา",
+      "original": "ข้อความต้นฉบับ",
+      "originalPlaceholder": "ป้อนข้อความ...",
+      "label": "ข้อความที่แปล",
+      "placeholder": "คำแปล...",
+      "copy": "คัดลอก",
+      "set": "ตั้งค่า",
+      "selectLang": "เลือกภาษา..."
+    },
+    "tasks": {
+      "title": "นักพากย์",
+      "empty": "เพิ่มเสียง",
+      "status": {
+        "pending": "รอดำเนินการ",
+        "generating": "กำลังสร้าง...",
+        "success": "สำเร็จ",
+        "error": "ข้อผิดพลาด"
+      },
+      "settings": {
+        "styleLabel": "สไตล์",
+        "stylePlaceholder": "เลือก",
+        "styleInherit": "(สืบทอด)",
+        "speedLabel": "ความเร็ว",
+        "pitchLabel": "ระดับเสียง",
+        "download": "ดาวน์โหลด"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "เสียง",
+    "filterLangPlaceholder": "กรอง...",
+    "allLangs": "ทั้งหมด",
+    "genderAll": "ทั้งหมด",
+    "genderMale": "ชาย",
+    "genderFemale": "หญิง",
+    "empty": "ไม่มีผลลัพธ์..."
+  },
+  "seo": {
+    "title": "แปลงข้อความเป็นเสียงฟรี",
+    "desc1": "ยินดีต้อนรับสู่ Edge TTS",
+    "featuresTitle": "คุณสมบัติ:",
+    "feature1": "74 ภาษา",
+    "feature2": "คำบรรยาย",
+    "feature3": "ปรับได้",
+    "feature4": "ไม่ต้องลงทะเบียน",
+    "feature5": "ฟรี",
+    "feature6": "MP3",
+    "feature7": "ง่าย",
+    "howToTitle": "วิธีใช้:",
+    "howTo1": "ภาษา:",
+    "howTo1Desc": "เลือก",
+    "howTo2": "ข้อความ:",
+    "howTo2Desc": "ป้อน",
+    "howTo3": "การตั้งค่า:",
+    "howTo3Desc": "ปรับ",
+    "howTo4": "สร้าง:",
+    "howTo4Desc": "คลิก",
+    "howTo5": "ดาวน์โหลด:",
+    "howTo5Desc": "บันทึก",
+    "desc2": "เหมาะสำหรับวิดีโอ",
+    "faqTitle": "คำถามที่พบบ่อย",
+    "faq1Q": "อุปกรณ์?",
+    "faq1A": "ทั้งหมด",
+    "faq2Q": "คำบรรยาย?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "ปรับแต่ง?",
+    "faq3A": "ได้",
+    "faq4Q": "การใช้งาน?",
+    "faq4A": "วิดีโอ",
+    "faq5Q": "เสียงธรรมชาติ?",
+    "faq5A": "เครื่องหมายวรรคตอน",
+    "faq6Q": "ข้อจำกัด?",
+    "faq6A": "ไม่มี",
+    "faq7Q": "เชิงพาณิชย์?",
+    "faq7A": "ได้",
+    "faq8Q": "ความเป็นส่วนตัว?",
+    "faq8A": "ปลอดภัย",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

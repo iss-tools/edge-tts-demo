@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Kalo në modalitetin e errët/çelur"
+  },
+  "tts": {
+    "panelTitle": "Paneli i Zërit",
+    "inputLabel": "Teksti",
+    "inputPlaceholder": "Shkruaj tekstin...",
+    "defaultText": "Përshëndetje, mirësevini në Edge-TTS!",
+    "generateBtn": "Gjenero Audio",
+    "generatingBtn": "Duke gjeneruar...",
+    "translate": {
+      "panelTitle": "Paneli i Përkthimit",
+      "original": "Teksti Origjinal",
+      "originalPlaceholder": "Shkruaj...",
+      "label": "Teksti i Përkthyer",
+      "placeholder": "Përkthimi...",
+      "copy": "Kopjo",
+      "set": "Vendos",
+      "selectLang": "Zgjidh gjuhën..."
+    },
+    "tasks": {
+      "title": "Lista e Zërave",
+      "empty": "Shto zëra",
+      "status": {
+        "pending": "Në pritje",
+        "generating": "Duke gjeneruar...",
+        "success": "Sukses",
+        "error": "Gabim"
+      },
+      "settings": {
+        "styleLabel": "Stili",
+        "stylePlaceholder": "Zgjidh",
+        "styleInherit": "(Trashëgo)",
+        "speedLabel": "Shpejtësia",
+        "pitchLabel": "Toni",
+        "download": "Shkarko"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Paneli i Zërave",
+    "filterLangPlaceholder": "Filtro...",
+    "allLangs": "Të gjitha",
+    "genderAll": "Të gjitha",
+    "genderMale": "Mashkull",
+    "genderFemale": "Femër",
+    "empty": "Asnjë rezultat..."
+  },
+  "seo": {
+    "title": "Tekst në Zë Falas",
+    "desc1": "Mirësevini në Edge TTS.",
+    "featuresTitle": "Veçoritë:",
+    "feature1": "74 gjuhë",
+    "feature2": "Titra",
+    "feature3": "I rregullueshëm",
+    "feature4": "Pa regjistrim",
+    "feature5": "Falas",
+    "feature6": "MP3",
+    "feature7": "I lehtë",
+    "howToTitle": "Si ta përdorni:",
+    "howTo1": "Gjuha:",
+    "howTo1Desc": "Zgjidh",
+    "howTo2": "Teksti:",
+    "howTo2Desc": "Shkruaj",
+    "howTo3": "Cilësimet:",
+    "howTo3Desc": "Rregullo",
+    "howTo4": "Gjenero:",
+    "howTo4Desc": "Kliko",
+    "howTo5": "Shkarko:",
+    "howTo5Desc": "Ruaj",
+    "desc2": "Perfekt për video.",
+    "faqTitle": "FAQ",
+    "faq1Q": "Pajisjet?",
+    "faq1A": "Të gjitha",
+    "faq2Q": "Titrat?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Përshtatja?",
+    "faq3A": "Po",
+    "faq4Q": "Përdorimi?",
+    "faq4A": "Video",
+    "faq5Q": "Zë natyral?",
+    "faq5A": "Shenjat e pikësimit",
+    "faq6Q": "Kufizimet?",
+    "faq6A": "Asnjë",
+    "faq7Q": "Komerciale?",
+    "faq7A": "Po",
+    "faq8Q": "Privatësia?",
+    "faq8A": "I sigurt",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

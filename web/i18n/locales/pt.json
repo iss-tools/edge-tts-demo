@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Alternar Modo Escuro/Claro"
+  },
+  "tts": {
+    "panelTitle": "Geração de Voz",
+    "inputLabel": "Texto",
+    "inputPlaceholder": "Digite o texto...",
+    "defaultText": "Olá, bem-vindo ao Edge-TTS!",
+    "generateBtn": "Gerar Áudio",
+    "generatingBtn": "Gerando...",
+    "translate": {
+      "panelTitle": "Tradução",
+      "original": "Texto Original",
+      "originalPlaceholder": "Digite...",
+      "label": "Texto Traduzido",
+      "placeholder": "Tradução...",
+      "copy": "Copiar",
+      "set": "Definir",
+      "selectLang": "Selecione..."
+    },
+    "tasks": {
+      "title": "Vozes",
+      "empty": "Adicione vozes",
+      "status": {
+        "pending": "Pendente",
+        "generating": "Gerando...",
+        "success": "Sucesso",
+        "error": "Erro"
+      },
+      "settings": {
+        "styleLabel": "Estilo",
+        "stylePlaceholder": "Selecione",
+        "styleInherit": "(Herdar)",
+        "speedLabel": "Velocidade",
+        "pitchLabel": "Tom",
+        "download": "Baixar"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Vozes",
+    "filterLangPlaceholder": "Filtrar...",
+    "allLangs": "Todos",
+    "genderAll": "Todos",
+    "genderMale": "Masculino",
+    "genderFemale": "Feminino",
+    "empty": "Sem resultados..."
+  },
+  "seo": {
+    "title": "TTS Gratuito",
+    "desc1": "Bem-vindo ao Edge TTS.",
+    "featuresTitle": "Recursos:",
+    "feature1": "74 idiomas",
+    "feature2": "Legendas",
+    "feature3": "Ajustável",
+    "feature4": "Sem registro",
+    "feature5": "Gratuito",
+    "feature6": "MP3",
+    "feature7": "Fácil",
+    "howToTitle": "Como usar:",
+    "howTo1": "Idioma:",
+    "howTo1Desc": "Selecione",
+    "howTo2": "Texto:",
+    "howTo2Desc": "Digite",
+    "howTo3": "Configurações:",
+    "howTo3Desc": "Ajuste",
+    "howTo4": "Gerar:",
+    "howTo4Desc": "Clique",
+    "howTo5": "Baixar:",
+    "howTo5Desc": "Salvar",
+    "desc2": "Perfeito para vídeos.",
+    "faqTitle": "FAQ",
+    "faq1Q": "Dispositivos?",
+    "faq1A": "Todos",
+    "faq2Q": "Legendas?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Personalização?",
+    "faq3A": "Sim",
+    "faq4Q": "Uso?",
+    "faq4A": "Vídeos",
+    "faq5Q": "Voz natural?",
+    "faq5A": "Pontuação",
+    "faq6Q": "Limites?",
+    "faq6A": "Nenhum",
+    "faq7Q": "Comercial?",
+    "faq7A": "Sim",
+    "faq8Q": "Privacidade?",
+    "faq8A": "Seguro",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

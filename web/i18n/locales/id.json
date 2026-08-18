@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Ganti Mode Gelap/Terang"
+  },
+  "tts": {
+    "panelTitle": "Panel Pembuatan Suara",
+    "inputLabel": "Teks untuk membuat suara",
+    "inputPlaceholder": "Masukkan teks untuk pembuatan suara...",
+    "defaultText": "Halo, selamat datang di sistem pembuatan suara Edge-TTS!",
+    "generateBtn": "Buat Audio",
+    "generatingBtn": "Membuat...",
+    "translate": {
+      "panelTitle": "Panel Terjemahan",
+      "original": "Teks Asli",
+      "originalPlaceholder": "Masukkan teks untuk diterjemahkan...",
+      "label": "Teks Terjemahan",
+      "placeholder": "Terjemahan akan muncul di sini...",
+      "copy": "Salin",
+      "set": "Terapkan",
+      "selectLang": "Pilih bahasa..."
+    },
+    "tasks": {
+      "title": "Daftar Aktor Suara",
+      "empty": "Silakan tambahkan aktor suara",
+      "status": {
+        "pending": "Tertunda",
+        "generating": "Membuat...",
+        "success": "Berhasil",
+        "error": "Gagal"
+      },
+      "settings": {
+        "styleLabel": "Gaya",
+        "stylePlaceholder": "Pilih gaya",
+        "styleInherit": "(Warisi)",
+        "speedLabel": "Kecepatan",
+        "pitchLabel": "Nada",
+        "download": "Unduh"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Panel Aktor Suara",
+    "filterLangPlaceholder": "Filter bahasa...",
+    "allLangs": "Semua bahasa",
+    "genderAll": "Semua",
+    "genderMale": "Pria",
+    "genderFemale": "Wanita",
+    "empty": "Tidak ada hasil..."
+  },
+  "seo": {
+    "title": "Text to Speech Online Gratis",
+    "desc1": "Selamat datang di Edge TTS.",
+    "featuresTitle": "Fitur Utama:",
+    "feature1": "74 bahasa",
+    "feature2": "Subtitle otomatis",
+    "feature3": "Kecepatan disesuaikan",
+    "feature4": "Tanpa daftar",
+    "feature5": "Gratis",
+    "feature6": "Unduh MP3",
+    "feature7": "Mudah digunakan",
+    "howToTitle": "Cara Penggunaan:",
+    "howTo1": "Pilih Bahasa:",
+    "howTo1Desc": "Pilih",
+    "howTo2": "Masukkan Teks:",
+    "howTo2Desc": "Ketik teks",
+    "howTo3": "Atur Pengaturan:",
+    "howTo3Desc": "Sesuaikan",
+    "howTo4": "Buat:",
+    "howTo4Desc": "Klik Buat",
+    "howTo5": "Unduh:",
+    "howTo5Desc": "Simpan MP3",
+    "desc2": "Sempurna untuk video.",
+    "faqTitle": "Pertanyaan Umum",
+    "faq1Q": "Perangkat?",
+    "faq1A": "Semua perangkat",
+    "faq2Q": "Format subtitle?",
+    "faq2A": "VTT dan SRT",
+    "faq3Q": "Penyesuaian?",
+    "faq3A": "Ya",
+    "faq4Q": "Kasus penggunaan?",
+    "faq4A": "Video",
+    "faq5Q": "Suara alami?",
+    "faq5A": "Gunakan tanda baca",
+    "faq6Q": "Batas?",
+    "faq6A": "Tidak ada",
+    "faq7Q": "Komersial?",
+    "faq7A": "Ya",
+    "faq8Q": "Privasi?",
+    "faq8A": "Aman",
+    "apiTitle": "Dokumentasi API",
+    "apiDesc": "Format API OpenAI."
+  }
+}

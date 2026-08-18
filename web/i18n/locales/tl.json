@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Lumipat ng Dark/Light Mode"
+  },
+  "tts": {
+    "panelTitle": "Panel ng Pagbuo ng Boses",
+    "inputLabel": "Teksto para sa boses",
+    "inputPlaceholder": "I-type ang teksto...",
+    "defaultText": "Kamusta, maligayang pagdating sa Edge-TTS!",
+    "generateBtn": "Bumuo ng Audio",
+    "generatingBtn": "Binubuo...",
+    "translate": {
+      "panelTitle": "Panel ng Pagsasalin",
+      "original": "Orihinal na Teksto",
+      "originalPlaceholder": "I-type ang teksto...",
+      "label": "Isinalin na Teksto",
+      "placeholder": "Lalabas dito ang salin...",
+      "copy": "Kopyahin",
+      "set": "Itakda",
+      "selectLang": "Pumili ng wika..."
+    },
+    "tasks": {
+      "title": "Listahan ng Boses",
+      "empty": "Magdagdag ng boses",
+      "status": {
+        "pending": "Nakabinbin",
+        "generating": "Binubuo...",
+        "success": "Tagumpay",
+        "error": "Nabigo"
+      },
+      "settings": {
+        "styleLabel": "Estilo",
+        "stylePlaceholder": "Pumili ng estilo",
+        "styleInherit": "(Mamanahin)",
+        "speedLabel": "Bilis",
+        "pitchLabel": "Tono",
+        "download": "I-download"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Panel ng mga Boses",
+    "filterLangPlaceholder": "I-filter ang wika...",
+    "allLangs": "Lahat ng wika",
+    "genderAll": "Lahat",
+    "genderMale": "Lalaki",
+    "genderFemale": "Babae",
+    "empty": "Walang resulta..."
+  },
+  "seo": {
+    "title": "Libreng Text to Speech",
+    "desc1": "Maligayang pagdating sa Edge TTS.",
+    "featuresTitle": "Mga Tampok:",
+    "feature1": "74 na wika",
+    "feature2": "Subtitle",
+    "feature3": "Naiaayos",
+    "feature4": "Walang rehistro",
+    "feature5": "Libre",
+    "feature6": "MP3",
+    "feature7": "Madali",
+    "howToTitle": "Paano Gamitin:",
+    "howTo1": "Wika:",
+    "howTo1Desc": "Pumili",
+    "howTo2": "Teksto:",
+    "howTo2Desc": "I-type",
+    "howTo3": "Settings:",
+    "howTo3Desc": "Ayusin",
+    "howTo4": "Bumuo:",
+    "howTo4Desc": "I-click",
+    "howTo5": "I-download:",
+    "howTo5Desc": "I-save",
+    "desc2": "Perpekto para sa mga video.",
+    "faqTitle": "Mga Madalas Itanong",
+    "faq1Q": "Mga device?",
+    "faq1A": "Lahat",
+    "faq2Q": "Format ng subtitle?",
+    "faq2A": "VTT at SRT",
+    "faq3Q": "Pagpapasadya?",
+    "faq3A": "Oo",
+    "faq4Q": "Paggamit?",
+    "faq4A": "Mga video",
+    "faq5Q": "Natural na boses?",
+    "faq5A": "Bantas",
+    "faq6Q": "Limitasyon?",
+    "faq6A": "Wala",
+    "faq7Q": "Komersyal?",
+    "faq7A": "Oo",
+    "faq8Q": "Privacy?",
+    "faq8A": "Ligtas",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

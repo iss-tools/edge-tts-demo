@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Karanlık/Aydınlık Modu Değiştir"
+  },
+  "tts": {
+    "panelTitle": "Ses Üretim Paneli",
+    "inputLabel": "Metin",
+    "inputPlaceholder": "Metin girin...",
+    "defaultText": "Merhaba, Edge-TTS'ye hoş geldiniz!",
+    "generateBtn": "Ses Üret",
+    "generatingBtn": "Üretiliyor...",
+    "translate": {
+      "panelTitle": "Çeviri Paneli",
+      "original": "Orijinal Metin",
+      "originalPlaceholder": "Metin girin...",
+      "label": "Çevrilen Metin",
+      "placeholder": "Çeviri...",
+      "copy": "Kopyala",
+      "set": "Ayarla",
+      "selectLang": "Dil seçin..."
+    },
+    "tasks": {
+      "title": "Ses Aktörleri",
+      "empty": "Ses ekleyin",
+      "status": {
+        "pending": "Bekliyor",
+        "generating": "Üretiliyor...",
+        "success": "Başarılı",
+        "error": "Hata"
+      },
+      "settings": {
+        "styleLabel": "Stil",
+        "stylePlaceholder": "Seç",
+        "styleInherit": "(Miras Al)",
+        "speedLabel": "Hız",
+        "pitchLabel": "Perde",
+        "download": "İndir"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Sesler Paneli",
+    "filterLangPlaceholder": "Dil filtrele...",
+    "allLangs": "Tüm diller",
+    "genderAll": "Tümü",
+    "genderMale": "Erkek",
+    "genderFemale": "Kadın",
+    "empty": "Sonuç yok..."
+  },
+  "seo": {
+    "title": "Ücretsiz Metinden Sese",
+    "desc1": "Edge TTS'ye hoş geldiniz.",
+    "featuresTitle": "Özellikler:",
+    "feature1": "74 dil",
+    "feature2": "Altyazı",
+    "feature3": "Ayarlanabilir",
+    "feature4": "Kayıt yok",
+    "feature5": "Ücretsiz",
+    "feature6": "MP3",
+    "feature7": "Kolay",
+    "howToTitle": "Nasıl Kullanılır:",
+    "howTo1": "Dil:",
+    "howTo1Desc": "Seç",
+    "howTo2": "Metin:",
+    "howTo2Desc": "Gir",
+    "howTo3": "Ayarlar:",
+    "howTo3Desc": "Ayarla",
+    "howTo4": "Üret:",
+    "howTo4Desc": "Tıkla",
+    "howTo5": "İndir:",
+    "howTo5Desc": "Kaydet",
+    "desc2": "Videolar için mükemmel.",
+    "faqTitle": "SSS",
+    "faq1Q": "Cihazlar?",
+    "faq1A": "Tümü",
+    "faq2Q": "Altyazı?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "Özelleştirme?",
+    "faq3A": "Evet",
+    "faq4Q": "Kullanım?",
+    "faq4A": "Videolar",
+    "faq5Q": "Doğal ses?",
+    "faq5A": "Noktalama",
+    "faq6Q": "Sınır?",
+    "faq6A": "Yok",
+    "faq7Q": "Ticari?",
+    "faq7A": "Evet",
+    "faq8Q": "Gizlilik?",
+    "faq8A": "Güvenli",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}

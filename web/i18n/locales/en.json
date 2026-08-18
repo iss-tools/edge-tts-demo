@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "Toggle Dark/Light Mode"
+  },
+  "tts": {
+    "panelTitle": "Voice Generation Panel",
+    "inputLabel": "Text to generate speech",
+    "inputPlaceholder": "Enter text for speech generation...",
+    "defaultText": "Hello, welcome to the Edge-TTS voice generation system! This is a test text, you can try changing various parameters and listen to different pronunciation effects.",
+    "generateBtn": "Generate Audio",
+    "generatingBtn": "Generating...",
+    "translate": {
+      "panelTitle": "Translation Panel",
+      "original": "Original Text",
+      "originalPlaceholder": "Enter text to translate...",
+      "label": "Translated Text",
+      "placeholder": "Translation will appear here...",
+      "copy": "Copy",
+      "set": "Set",
+      "selectLang": "Select language..."
+    },
+    "tasks": {
+      "title": "Voice Actors List",
+      "empty": "Please add voice actors from the right panel",
+      "status": {
+        "pending": "Pending",
+        "generating": "Generating...",
+        "success": "Success",
+        "error": "Failed"
+      },
+      "settings": {
+        "styleLabel": "Style",
+        "stylePlaceholder": "Select style",
+        "styleInherit": "(Inherit global style)",
+        "speedLabel": "Speed",
+        "pitchLabel": "Pitch",
+        "download": "Download"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "Voice Actors Panel",
+    "filterLangPlaceholder": "Filter language...",
+    "allLangs": "All languages",
+    "genderAll": "All",
+    "genderMale": "Male",
+    "genderFemale": "Female",
+    "empty": "Loading or No results..."
+  },
+  "seo": {
+    "title": "Free Text to Speech Online - 74 Languages, 322 Voices",
+    "desc1": "Welcome to Edge TTS, your all-in-one solution for text-to-speech and subtitle generation. With support for 74 languages and 322 unique voices, we offer the most comprehensive voice and subtitle generation tool available online. No registration or login required—simply enter your text and get both audio and subtitles instantly.",
+    "featuresTitle": "Key Features:",
+    "feature1": "Support for 74 languages and 322 high-quality voices",
+    "feature2": "Generate VTT and SRT subtitle files automatically",
+    "feature3": "Adjustable speech rate and pitch control",
+    "feature4": "No registration or login needed",
+    "feature5": "Completely free to use - no limitations",
+    "feature6": "Download audio in MP3 format",
+    "feature7": "User-friendly interface for quick conversion",
+    "howToTitle": "How to Use:",
+    "howTo1": "Select Language & Voice:",
+    "howTo1Desc": "Choose from 74 languages and 322 voice options",
+    "howTo2": "Enter Text:",
+    "howTo2Desc": "Type or paste your text in the input area",
+    "howTo3": "Adjust Settings:",
+    "howTo3Desc": "Customize speech rate and auto-play options",
+    "howTo4": "Generate:",
+    "howTo4Desc": "Click \"Generate Audio\" to create your audio and subtitle files",
+    "howTo5": "Download:",
+    "howTo5Desc": "Get your MP3 audio and subtitle files (VTT/SRT format)",
+    "desc2": "Perfect for creating video voiceovers, audiobooks, educational content, or learning new languages. Try it now and experience professional-quality text-to-speech conversion with automatic subtitle generation!",
+    "faqTitle": "Frequently Asked Questions",
+    "faq1Q": "What devices and browsers does Edge TTS support?",
+    "faq1A": "Edge TTS is a web-based tool that works on all modern devices (PC, tablet, and mobile) and browsers (Chrome, Firefox, Safari, and Edge). No software installation needed—just visit the website and start converting.",
+    "faq2Q": "What subtitle formats does Edge TTS support?",
+    "faq2A": "Edge TTS automatically generates subtitles in both VTT and SRT formats alongside your audio. These industry-standard formats are compatible with most video editing software and online platforms, making them perfect for video content creation.",
+    "faq3Q": "How can I customize the voice output?",
+    "faq3A": "You can fully customize your audio by adjusting the speech rate (0.5x to 2x speed) and pitch. These settings are perfect for different use cases—use slower speeds for language learning or faster speeds for quick content review.",
+    "faq4Q": "What are the main use cases for Edge TTS?",
+    "faq4A": "Edge TTS is perfect for creating video voiceovers, audiobooks, e-learning content, podcast production, public announcements, and language learning materials. With subtitle generation, it's especially useful for making accessible content and international marketing materials.",
+    "faq5Q": "How do I get the most natural-sounding results?",
+    "faq5A": "For the most natural results, use properly formatted text with appropriate punctuation. Our AI technology automatically adjusts intonation and pacing based on punctuation marks, creating more natural-sounding speech. Try different voices to find the one that best suits your content.",
+    "faq6Q": "Is there a limit to how much text I can convert?",
+    "faq6A": "While there's no strict limit, we recommend converting text in segments for the best experience. For longer content like audiobooks or extensive scripts, breaking the text into smaller sections ensures optimal processing and gives you more control over the final output.",
+    "faq7Q": "Can I use Edge TTS for commercial projects?",
+    "faq7A": "Yes! Edge TTS is free for both personal and commercial use. Whether you're creating content for social media, educational platforms, or business presentations, you can use our tool without any licensing concerns. The generated audio and subtitle files are yours to use as needed.",
+    "faq8Q": "How does Edge TTS ensure privacy and security?",
+    "faq8A": "We prioritize your privacy—no registration or login required. Your text is only used for generating audio and subtitles, and we don't store any content after processing. The entire conversion process happens in real-time, and no personal information is collected.",
+    "apiTitle": "API Documentation (OpenAI Format)",
+    "apiDesc": "You can call this service programmatically using the standard OpenAI API format."
+  }
+}

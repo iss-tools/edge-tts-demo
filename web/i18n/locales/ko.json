@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "다크/라이트 모드 전환"
+  },
+  "tts": {
+    "panelTitle": "음성 생성 패널",
+    "inputLabel": "음성을 생성할 텍스트",
+    "inputPlaceholder": "음성 생성을 위한 텍스트를 입력하세요...",
+    "defaultText": "안녕하세요, Edge-TTS 음성 생성 시스템에 오신 것을 환영합니다! 이것은 테스트 텍스트입니다.",
+    "generateBtn": "음성 생성",
+    "generatingBtn": "생성 중...",
+    "translate": {
+      "panelTitle": "번역 패널",
+      "original": "원본 텍스트",
+      "originalPlaceholder": "번역할 텍스트 입력...",
+      "label": "번역된 텍스트",
+      "placeholder": "번역이 여기에 표시됩니다...",
+      "copy": "복사",
+      "set": "설정",
+      "selectLang": "언어 선택..."
+    },
+    "tasks": {
+      "title": "성우 목록",
+      "empty": "오른쪽 패널에서 성우를 추가하세요",
+      "status": {
+        "pending": "대기 중",
+        "generating": "생성 중...",
+        "success": "성공",
+        "error": "실패"
+      },
+      "settings": {
+        "styleLabel": "스타일",
+        "stylePlaceholder": "스타일 선택",
+        "styleInherit": "(글로벌 스타일 상속)",
+        "speedLabel": "속도",
+        "pitchLabel": "피치",
+        "download": "다운로드"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "성우 패널",
+    "filterLangPlaceholder": "언어 필터링...",
+    "allLangs": "모든 언어",
+    "genderAll": "모두",
+    "genderMale": "남성",
+    "genderFemale": "여성",
+    "empty": "로딩 중 또는 결과 없음..."
+  },
+  "seo": {
+    "title": "무료 온라인 텍스트 음성 변환",
+    "desc1": "Edge TTS에 오신 것을 환영합니다. 등록 없이 사용할 수 있습니다.",
+    "featuresTitle": "주요 기능:",
+    "feature1": "74개 언어 지원",
+    "feature2": "자막 자동 생성",
+    "feature3": "속도 및 피치 조절",
+    "feature4": "등록 불필요",
+    "feature5": "완전 무료",
+    "feature6": "MP3 다운로드",
+    "feature7": "사용자 친화적 인터페이스",
+    "howToTitle": "사용 방법:",
+    "howTo1": "언어 선택:",
+    "howTo1Desc": "언어 선택",
+    "howTo2": "텍스트 입력:",
+    "howTo2Desc": "텍스트 입력",
+    "howTo3": "설정 조정:",
+    "howTo3Desc": "설정 조정",
+    "howTo4": "생성:",
+    "howTo4Desc": "생성 버튼 클릭",
+    "howTo5": "다운로드:",
+    "howTo5Desc": "파일 다운로드",
+    "desc2": "비디오 음성 더빙 등에 적합합니다.",
+    "faqTitle": "자주 묻는 질문",
+    "faq1Q": "지원 기기는?",
+    "faq1A": "모든 기기 지원",
+    "faq2Q": "자막 형식은?",
+    "faq2A": "VTT 및 SRT 지원",
+    "faq3Q": "사용자 정의?",
+    "faq3A": "속도 및 피치 조절 가능",
+    "faq4Q": "사용 사례?",
+    "faq4A": "비디오 더빙 등",
+    "faq5Q": "자연스러운 음성?",
+    "faq5A": "적절한 구두점 사용",
+    "faq6Q": "제한?",
+    "faq6A": "제한 없음",
+    "faq7Q": "상업적 사용?",
+    "faq7A": "무료",
+    "faq8Q": "개인정보?",
+    "faq8A": "저장 안함",
+    "apiTitle": "API 문서",
+    "apiDesc": "OpenAI API 형식을 사용합니다."
+  }
+}

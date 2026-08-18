@@ -1,0 +1,94 @@
+{
+  "header": {
+    "title": "Edge-TTS Demo",
+    "themeToggle": "အမည်း/အလင်းပြောင်းရန်"
+  },
+  "tts": {
+    "panelTitle": "အသံဖန်တီးမှု",
+    "inputLabel": "စာသား",
+    "inputPlaceholder": "စာသားထည့်ပါ...",
+    "defaultText": "မင်္ဂလာပါ၊ Edge-TTS မှကြိုဆိုပါသည်!",
+    "generateBtn": "အသံဖန်တီးရန်",
+    "generatingBtn": "ဖန်တီးနေသည်...",
+    "translate": {
+      "panelTitle": "ဘာသာပြန်",
+      "original": "မူရင်းစာသား",
+      "originalPlaceholder": "စာသားထည့်ပါ...",
+      "label": "ဘာသာပြန်ပြီးစာသား",
+      "placeholder": "ဘာသာပြန်...",
+      "copy": "ကူးယူရန်",
+      "set": "သတ်မှတ်ရန်",
+      "selectLang": "ဘာသာစကားရွေးပါ..."
+    },
+    "tasks": {
+      "title": "အသံများ",
+      "empty": "အသံထည့်ပါ",
+      "status": {
+        "pending": "စောင့်ဆိုင်းနေသည်",
+        "generating": "ဖန်တီးနေသည်...",
+        "success": "အောင်မြင်သည်",
+        "error": "အမှား"
+      },
+      "settings": {
+        "styleLabel": "စတိုင်",
+        "stylePlaceholder": "ရွေးပါ",
+        "styleInherit": "(ဆက်ခံရန်)",
+        "speedLabel": "အမြန်နှုန်း",
+        "pitchLabel": "အသံအနိမ့်အမြင့်",
+        "download": "ဒေါင်းလုဒ်"
+      }
+    }
+  },
+  "voices": {
+    "panelTitle": "အသံများ",
+    "filterLangPlaceholder": "ရှာဖွေရန်...",
+    "allLangs": "အားလုံး",
+    "genderAll": "အားလုံး",
+    "genderMale": "ကျား",
+    "genderFemale": "မ",
+    "empty": "မတွေ့ပါ..."
+  },
+  "seo": {
+    "title": "အခမဲ့ TTS",
+    "desc1": "Edge TTS မှကြိုဆိုပါသည်။",
+    "featuresTitle": "အင်္ဂါရပ်များ:",
+    "feature1": "ဘာသာစကား ၇၄ မျိုး",
+    "feature2": "စာတန်းထိုး",
+    "feature3": "ချိန်ညှိနိုင်သည်",
+    "feature4": "စာရင်းသွင်းရန်မလို",
+    "feature5": "အခမဲ့",
+    "feature6": "MP3",
+    "feature7": "လွယ်ကူသည်",
+    "howToTitle": "အသုံးပြုနည်း:",
+    "howTo1": "ဘာသာစကား:",
+    "howTo1Desc": "ရွေးပါ",
+    "howTo2": "စာသား:",
+    "howTo2Desc": "ထည့်ပါ",
+    "howTo3": "ဆက်တင်များ:",
+    "howTo3Desc": "ချိန်ညှိပါ",
+    "howTo4": "ဖန်တီးရန်:",
+    "howTo4Desc": "နှိပ်ပါ",
+    "howTo5": "ဒေါင်းလုဒ်:",
+    "howTo5Desc": "သိမ်းပါ",
+    "desc2": "ဗီဒီယိုအတွက်ကောင်းမွန်သည်။",
+    "faqTitle": "မေးလေ့ရှိသောမေးခွန်းများ",
+    "faq1Q": "စက်ပစ္စည်းများ?",
+    "faq1A": "အားလုံး",
+    "faq2Q": "စာတန်းထိုး?",
+    "faq2A": "VTT, SRT",
+    "faq3Q": "စိတ်ကြိုက်?",
+    "faq3A": "ဟုတ်ကဲ့",
+    "faq4Q": "အသုံးပြုမှု?",
+    "faq4A": "ဗီဒီယို",
+    "faq5Q": "သဘာဝကျသောအသံ?",
+    "faq5A": "ပုဒ်ဖြတ်ပုဒ်ရပ်",
+    "faq6Q": "ကန့်သတ်ချက်?",
+    "faq6A": "မရှိပါ",
+    "faq7Q": "စီးပွားရေး?",
+    "faq7A": "ဟုတ်ကဲ့",
+    "faq8Q": "လုံခြုံရေး?",
+    "faq8A": "လုံခြုံသည်",
+    "apiTitle": "API",
+    "apiDesc": "OpenAI API."
+  }
+}
