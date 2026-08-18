@@ -49,6 +49,9 @@
     "empty": "Loading or No results..."
   },
   "seo": {
+    "metaTitle": "Edge TTS 演示 - 免费在线文本转语音与 AI 配音生成器",
+    "metaDesc": "完全免费的在线文本转语音(TTS)工具，基于微软 Edge TTS。支持74种语言，322种发音人，并可自动生成字幕，无需注册即可使用。",
+    "metaKeywords": "Edge TTS, 文本转语音, 免费TTS, 语音合成, AI配音, 在线配音, MP3下载, 自动生成字幕",
     "title": "Free Text to Speech Online - 74 Languages, 322 Voices",
     "desc1": "Welcome to Edge TTS, your all-in-one solution for text-to-speech and subtitle generation. With support for 74 languages and 322 unique voices, we offer the most comprehensive voice and subtitle generation tool available online. No registration or login required—simply enter your text and get both audio and subtitles instantly.",
     "featuresTitle": "Key Features:",

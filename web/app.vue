@@ -1,3 +1,16 @@
+<script setup>
+import { useI18n } from 'vue-i18n'
+import { useSeoMeta } from '#imports'
+
+const { t } = useI18n()
+
+useSeoMeta({
+  title: () => t('seo.metaTitle'),
+  description: () => t('seo.metaDesc'),
+  keywords: () => t('seo.metaKeywords')
+})
+</script>
+
 <template>
   <div class="app-root">
     <NuxtPage />
