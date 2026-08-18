@@ -1,7 +1,7 @@
 # 🎙️ VoiceCraft - AI-Powered Voice Processing Platform
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo)
-[![Deploy to Cloudflare Pages](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo)
+<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
+<a href="https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare Pages"/></a>
 
 **[English](README.md)** | **[简体中文](README.zh-CN.md)**
 
@@ -69,6 +69,24 @@ curl -X POST "http://localhost:3000/v1/audio/speech" \
   }' \
   --output speech.mp3
 ```
+
+## 📝 Git Commit Conventions
+
+This project uses Husky, commitlint, and lint-staged to enforce code quality and standard commit messages. Your commit messages must follow the [Conventional Commits](https://www.conventionalcommits.org/) format.
+
+Supported prefixes include:
+- `feat`: A new feature
+- `fix`: A bug fix
+- `docs`: Documentation only changes
+- `style`: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
+- `refactor`: A code change that neither fixes a bug nor adds a feature
+- `perf`: A code change that improves performance
+- `test`: Adding missing tests or correcting existing tests
+- `chore`: Changes to the build process or auxiliary tools and libraries such as documentation generation
+
+Example: `git commit -m "feat: add user login"`
+
+*Note: ESLint will automatically format your code during the pre-commit phase. Ensure your code passes all linting rules.*
 
 ## 🤝 Contributing
 Issues and Pull Requests are always welcome!

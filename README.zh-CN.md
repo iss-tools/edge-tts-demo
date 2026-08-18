@@ -1,7 +1,7 @@
 # 🎙️ VoiceCraft - AI驱动的语音处理平台
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo)
-[![Deploy to Cloudflare Pages](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo)
+<a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo"><img src="https://vercel.com/button" alt="Deploy with Vercel"/></a>
+<a href="https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2Fiss-tools%2Fedge-tts-demo"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare Pages"/></a>
 
 **[English](README.md)** | **[简体中文](README.zh-CN.md)**
 
@@ -70,9 +70,26 @@ curl -X POST "http://localhost:3000/v1/audio/speech" \
   --output speech.mp3
 ```
 
+## 📝 Git 提交规范
+
+本项目配置了 Husky、commitlint 和 lint-staged，以确保代码质量和提交信息的规范性。所有的代码提交都必须遵循 [Conventional Commits](https://www.conventionalcommits.org/) 标准。
+
+支持的提交前缀包括：
+- `feat`: 新增功能
+- `fix`: 修复 Bug
+- `docs`: 仅文档修改
+- `style`: 不影响代码含义的更改（空格、格式化、缺失的分号等）
+- `refactor`: 既不修复 Bug 也不添加新功能的代码重构
+- `perf`: 提高性能的代码更改
+- `test`: 添加缺失的测试或纠正现有的测试
+- `chore`: 构建过程或辅助工具（如文档生成）的更改
+
+示例：`git commit -m "feat: 新增用户登录功能"`
+
+*注意：在执行 `git commit` 时，ESLint 会自动在后台运行并格式化你的代码，如果不符合规范，提交将会被拒绝。*
+
 ## 🤝 贡献
-欢迎提交 Issue 和 Pull Request！
+欢迎提出 Issues 和 Pull Requests！
 
 ## 📄 许可证
 MIT License
-
